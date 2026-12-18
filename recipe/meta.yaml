@@ -1,4 +1,3 @@
-{% set python_min = "3.11" %}
 {% set name = "modflow-setup" %}
 {% set version = "0.8.1" %}
 
